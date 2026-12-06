@@ -40,7 +40,7 @@ jobs:
         id: hacs-image
         run: python3 .github/scripts/resolve-hacs-image.py
       - name: Run HACS validator
-        uses: javaDevJT/actions-commons/actions/build-image@249e8ccf0a80d7960decefe0bc6c4c7daeccbda7
+        uses: javaDevJT/actions-commons/actions/build-image@main
         env:
           DOCKER_BUILD_RECORD_UPLOAD: "false"
           HACS_GITHUB_TOKEN: ${{ github.token }}
