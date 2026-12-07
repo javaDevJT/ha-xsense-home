@@ -40,4 +40,6 @@ jobs:
       - name: Register Hassfest problem matcher
         run: echo "::add-matcher::$GITHUB_WORKSPACE/.ci/trusted-adapter/.github/scripts/hassfest-problem-matcher.json"
       - name: Hassfest validation
-        run: bash .ci/trusted-adapter/.github/scripts/ha-validators.sh hassfest
+        uses: javaDevJT/actions-commons/actions/hassfest-remote@main
+        with:
+          adapter-path: .ci/trusted-adapter
